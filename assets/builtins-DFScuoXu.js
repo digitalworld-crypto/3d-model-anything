@@ -1,0 +1,1 @@
+import{H as e}from"./three.core-DftRFJBp.js";function t(t){let n=new e;return n.name=`builtins`,n}export{t as build};

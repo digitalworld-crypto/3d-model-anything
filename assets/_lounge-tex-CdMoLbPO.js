@@ -1,0 +1,1 @@
+export{t as boxLabelTexture,n as canvasTex,r as capLogoTexture,i as capPatchTexture,a as chromePillowTexture,o as plyEdgeTexture,s as ribStripeTexture,c as roombaTopTexture}from"./_lounge-tex-hMSEeBbM.js";

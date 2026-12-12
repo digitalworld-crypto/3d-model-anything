@@ -1,0 +1,1 @@
+export{t as M,n as Prop,r as box,i as boxUV,a as canvasTex,o as cyl,s as face,c as kitMaterials,l as labelMat,u as lathe,d as pbr,f as planarXY,p as planarXZ,m as rbox,h as rod,g as rrect,_ as sanitize,v as tangle,y as tex,b as tint,x as tube}from"./_shelf-kit-B5TpGuqD.js";

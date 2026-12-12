@@ -1,0 +1,1 @@
+export{t as Batch,n as M,r as boxUV,i as canvasTex,a as cyl,o as gearMaterials,s as item,c as lathe,l as loadModel,u as noPhys,d as phys,f as physical,p as planarUV,m as rbox,h as rod,g as rrect,_ as slab,v as standard,y as tex,b as tube}from"./_hd-gear-util-D4WggXVi.js";
